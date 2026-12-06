@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#53728a" />
+    <title>Room Zero</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css?v=111" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <button class="brand" id="brandHome" type="button" aria-label="Room Zero home">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i></span>
+          <span>room zero.</span>
+        </button>
+        <div class="topbar-actions">
+          <button class="language-switch" id="languageSwitch" type="button" aria-label="Switch language">中文 <span>/</span> EN</button>
+          <button class="menu-button" id="resetButton" type="button" aria-label="Reset progress">↻</button>
+        </div>
+      </header>
+
+      <main id="app" tabindex="-1"></main>
+
+      <footer class="footer"><span>room zero.</span><span id="footerMotto">每一间理想卧室，都有一个起点。</span><a href="privacy.html">隐私说明 / Privacy</a></footer>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="design-rules.js"></script>
+    <script src="room.js"></script>
+    <script src="bedroom-layout.js?v=071"></script>
+    <script src="bedroom.js?v=03"></script>
+    <script src="visuals.js"></script>
+    <script src="identity.js?v=033"></script>
+    <script src="personal.js?v=040"></script>
+    <script src="colour.js?v=042"></script>
+    <script src="layout-inspirations.js?v=080"></script>
+    <script src="layout-quest.js?v=081"></script>
+    <script src="shopping-recs.js?v=090"></script>
+    <script src="shopping.js?v=093"></script>
+    <script src="actions.js?v=050"></script>
+    <script src="portfolio.js?v=053"></script>
+    <script src="dream-visual.js?v=102"></script>
+    <script src="dream.js?v=102"></script>
+    <script src="manual.js?v=005"></script>
+    <script src="app.js?v=111"></script>
+  </body>
+</html>

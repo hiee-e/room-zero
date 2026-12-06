@@ -1,0 +1,26 @@
+# Deny by default; only explicitly listed files may be added.
+*
+!/index.html
+!/styles.css
+!/design-rules.js
+!/room.js
+!/bedroom-layout.js
+!/bedroom.js
+!/visuals.js
+!/identity.js
+!/personal.js
+!/colour.js
+!/layout-inspirations.js
+!/layout-quest.js
+!/shopping-recs.js
+!/shopping.js
+!/actions.js
+!/portfolio.js
+!/dream-visual.js
+!/dream.js
+!/manual.js
+!/app.js
+!/privacy.html
+!/README.md
+!/.gitignore
+!/LICENSE
