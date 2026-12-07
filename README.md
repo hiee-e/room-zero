@@ -3,6 +3,8 @@
 **Every dream room starts somewhere.**  
 每一间理想卧室，都有一个起点。
 
+[Live Demo（在线体验）](https://hiee-e.github.io/room-zero/)
+
 Room Zero is a free, interactive bedroom design planning tool that helps you discover your personal style and envision your ideal bedroom before making changes.
 
 Room Zero 是一款免费的交互式卧室设计规划工具，通过循序渐进的探索，帮助用户发现自己的审美偏好，找到理想卧室的改造方向。
@@ -47,6 +49,8 @@ No installation, account registration or paid subscription is required.
 无需安装软件、注册账号或付费订阅。
 
 ### Online | 在线体验
+
+[Live Demo（在线体验）](https://hiee-e.github.io/room-zero/)
 
 Open the Room Zero website and begin your design journey.
 
